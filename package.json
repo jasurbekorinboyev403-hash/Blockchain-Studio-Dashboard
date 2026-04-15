@@ -1,7 +1,7 @@
 {
-  "name": "web3js-dapp",
+  "name": "blockchain-studio-dashboard",
   "version": "1.0.0",
-  "description": "Web3.js bilan Localhost DApp - Smart kontrakt boshqaruvi",
+  "description": "Blockchain Studio Dashboard - Web3.js, MetaMask va localhost smart contract boshqaruvi",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5174",
     "build": "vite build",
